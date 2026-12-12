@@ -1,5 +1,8 @@
 # Plink
 
+> 🏆🥈 After a night of hacking without a blink, Plink won second place in the Genesis track!
+> Rise In Stellar Hackathon - Grand Pera, September 2026
+
 **Create a payment link in a blink.**
 
 Plink is link-first group funding on Stellar. Someone creates a link for a goal with a target
@@ -12,7 +15,7 @@ every contributor takes their own money back.
 Built at the Stellar Pro Hackathon 2026 (Istanbul, Genesis track). Live on
 **Stellar testnet** with real on-chain contributions, claims and refunds.
 
-- Live app: <a href="https://stellar-hackathon-grand-pera.osmn.cc/" target="_blank" rel="noopener">stellar-hackathon-grand-pera.osmn.cc</a>
+- Live app: <a href="https://plink.osmn.cc/" target="_blank" rel="noopener">plink.osmn.cc</a>
 - Product cheat sheet: <a href="https://claude.ai/artifact/HtTkMattk7Dz5BX7aYwYr8" target="_blank" rel="noopener">claude.ai/artifact/HtTkMattk7Dz5BX7aYwYr8</a>
 - Pitch deck: <a href="https://docs.google.com/presentation/d/1NXpIT-jFjC1L2SvEaBzkXUeodj5aBRCqzd3vKQcNAtg/edit?usp=sharing" target="_blank" rel="noopener">Google Slides</a>
 - Contract: <a href="https://stellar.expert/explorer/testnet/contract/CDTYAFC6LL2DSZYOIPRLXN2TU4OJ6B7TMZCKVDTJATUAJZMKWTNE564L" target="_blank" rel="noopener"><code>CDTYAFC6LL2DSZYOIPRLXN2TU4OJ6B7TMZCKVDTJATUAJZMKWTNE564L</code></a> (see [deployments/testnet.json](deployments/testnet.json))
@@ -170,7 +173,7 @@ just up               # docker compose up -d --build
 Caddy in front of it:
 
 ```caddyfile
-stellar-hackathon-grand-pera.osmn.cc {
+plink.osmn.cc {
     reverse_proxy 127.0.0.1:10013
 }
 ```
