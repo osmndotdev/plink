@@ -1,6 +1,6 @@
 # Plink
 
-> 🏆🥈 After a night of hacking without a blink, Plink won second place in the Genesis track!
+> 🏆🥈 After a night of hacking without a blink, Plink won second place in the Genesis track!\
 > Rise In Stellar Hackathon - Grand Pera, September 2026
 
 **Create a payment link in a blink.**
